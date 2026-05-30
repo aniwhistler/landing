@@ -1,0 +1,5 @@
+.banner {
+  height: 600px;
+  background-image: linear-gradient(#ffffff30, #ffffff30), url('../../images/dank-banner.jpg');
+  background-position: center;
+}

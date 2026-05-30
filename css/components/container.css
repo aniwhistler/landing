@@ -1,0 +1,36 @@
+.container {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: rgb(40, 43, 40);
+  text-shadow: 1px 1px 4px white;
+}
+
+.container p {
+  font-weight: 800;
+  margin: 0;
+  margin-bottom: 10px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-container {
+  display: flex;
+  height: 200px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 50px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.footer-container p {
+  position: absolute;
+  bottom: -275px;
+  color: rgb(82, 82, 82);
+}
